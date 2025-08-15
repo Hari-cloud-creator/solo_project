@@ -1,3 +1,4 @@
 this is solo project files
 this is testing between fetching and pull command
+the is second type of file as well merging
 
